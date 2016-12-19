@@ -1,4 +1,5 @@
 ##Annotations
+Application programmer uses annotations provided by drivers based on their meaning & driver programmers define annotation to manage the behavior of the application. 
 
 ##Types of Annotations
 * Marker Annotation - No arguments in annotation
