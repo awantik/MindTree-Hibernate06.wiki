@@ -14,9 +14,10 @@
 14. HQL 
 15. HCQL  
 16. Criteria, Restrictions, Projections 
-17. Named Query 
-18. MongoDb Integration
-19. Transactions 
+17. Named Query
+18. Spring-Hibernate-DAO Integration 
+19. MongoDb Integration
+20. Transactions 
 
 Optional Topic:
 * Compounded Mapping
