@@ -11,11 +11,11 @@ Application programmer uses annotations provided by drivers based on their meani
   `@interface MyAnnotation{ ...}`
 * Members can be declared but looks like methods. We should not provide implementation for these members.
  
-/*
- * @interface Bean{
- * Sting name();
- * }
- */
+
+`@interface Bean{`
+`Sting name();`
+`}`
+
 
 /* @Bean(name="abc") */
 
