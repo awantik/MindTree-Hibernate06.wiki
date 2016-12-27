@@ -14,6 +14,7 @@
 14. HQL 
 15. HCQL  
 16. Criteria, Restrictions, Projections 
+17. Interceptors
 17. Named Query
 18. Spring-Hibernate-DAO Integration 
 19. MongoDb Integration
